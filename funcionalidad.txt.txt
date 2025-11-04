@@ -1,0 +1,3 @@
+Simulación de nueva funcionalidad.
+Esta prueba pertenece a la Actividad 3: Implementación del flujo GitHub Flow.
+Autor: Dayhana
